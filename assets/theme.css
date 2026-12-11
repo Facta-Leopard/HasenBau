@@ -1,0 +1,10 @@
+/* HasenBau 색: 앱 아이콘과 기존 사이트(site.css)의 종이 색에서 뽑음.
+   --accent #914027(기존 --clay) 흰 바탕 대비 7.1:1, 흰 글자 대비 7.1:1
+   다크 --accent #e89470 #141618 대비 7.7:1, --on-accent #1a0d07 대비 8.1:1
+   번짐: 숲 초록(기존 --ink 계열), 한지 크림, 흙 주황 */
+:root{--accent:#914027;--on-accent:#ffffff;--wash-1:#4f7a5c;--wash-2:#e8c48f;--wash-3:#c86a46}
+@media (prefers-color-scheme:dark){:root{--accent:#e89470;--on-accent:#1a0d07;--wash-1:#3f6b4f;--wash-2:#b98a52;--wash-3:#a5502f}}
+/* 고정 상단 바 아래로 앵커가 가려지지 않게 */
+[id]{scroll-margin-top:88px}
+/* 개인정보 처리방침: 구역(section)이 이어질 때 사이 간격 */
+.doc section+section{margin-top:44px}
